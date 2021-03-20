@@ -12,7 +12,17 @@ In order to make that connection we need some components:
 We need the cable to properly convert the USB signal from the computer to a serial for the UART interface on the Pi. Also, we need the SD to be formated with the Raspbian OS (now Raspberry Pi OS), in order to be properly formatted to boot our kernel. The booting sequence of the Raspberry Pi is explained in the [[Bootloader]] page.
 
 ## Install Raspberry Pi OS
-Installation guide.
+The way to install the Raspberry Pi OS on a Pi is covered by the official Rasberry Pi documentation, so it suggested to follow the [Installing operating system images](https://www.raspberrypi.org/documentation/installation/installing-images/) guide, depending on the host OS.
+
+A basic overview of the installation steps is the following:
+
+- Download the latest version of Raspberry Pi Imager and install it.
+- Connect an SD card reader with the SD card inside.
+- Open Raspberry Pi Imager and choose the required OS from the list presented.
+    - Choose the 32-bit Lite version with no Desktop Environment as it is much lighter and smaller.
+- Choose the SD card you wish to write your image to.
+- Review your selections and click 'WRITE' to begin writing data to the SD card.
+
 
 ## Drivers for Linux Host
 Linux Kernels 2.4.31 and above already have the `PL2303` and `CP210X` USB driver for the Console Lead built-in, so you should not need to install that.
@@ -121,8 +131,8 @@ After you had a successful serial connection to the Pi with the USB to TTL cable
 See the [[Installation]] page in order to build and run the kernel using the serial console.
 
 
-## Guides
-Available guides to help with the serial connection with the Pi:
+## Resources
+Guide to help with the serial connection with the Pi, and official documentation about the UART interface on the Raspberry Pi:
 
 - [Adafruit's Raspberry Pi Lesson 5. Using a Console Cable](https://cdn-learn.adafruit.com/downloads/pdf/adafruits-raspberry-pi-lesson-5-using-a-console-cable.pdf)
 - [UART configuration, raspberrypi.org](https://www.raspberrypi.org/documentation/configuration/uart.md)
