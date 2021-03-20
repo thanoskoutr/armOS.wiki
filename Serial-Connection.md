@@ -76,7 +76,7 @@ sudo raspi-config
 - When it asks you to reboot, press *Yes*.
 - If it is not shown, reboot it yourself.
 
-## Test & Configure
+## Test and Configure
 After that you have connected the leads to the Pi, connect the USB on the linux host and power up the Pi.
 
 Open a terminal on the linux host and find in which serial port the Pi is connected. Usually, the device is called `/dev/ttyUSB0`.
