@@ -14,6 +14,7 @@ We need the cable to properly convert the USB signal from the computer to a seri
 ## Install Raspberry Pi OS
 The way to install the Raspberry Pi OS on a Pi is covered by the official Rasberry Pi documentation, so it suggested to follow the [Installing operating system images](https://www.raspberrypi.org/documentation/installation/installing-images/) guide, depending on the host OS.
 
+### Using Raspberry Pi Imager
 A basic overview of the installation steps is the following:
 
 - Download the latest version of Raspberry Pi Imager and install it.
@@ -23,6 +24,32 @@ A basic overview of the installation steps is the following:
 - Choose the SD card you wish to write your image to.
 - Review your selections and click 'WRITE' to begin writing data to the SD card.
 
+### Using the Terminal
+Download from [Raspberry Pi site](https://www.raspberrypi.org/software/operating-systems/#raspberry-pi-os-32-bit) the Raspbian Pi OS 32bit Lite version:
+```bash
+wget https://downloads.raspberrypi.org/raspios_lite_armhf/images/raspios_lite_armhf-2021-01-12/2021-01-11-raspios-buster-armhf-lite.zip
+```
+
+Insert SD Card on computer.
+
+Unmount SD Card, if it mounted by the OS:
+```bash
+sudo umount /dev/mmcblk0p*
+```
+
+or if inserted with a USB stick:
+```bash
+sudo umount /dev/sdb*
+```
+
+Write Pi OS `*.img` to SD card device:
+```bash
+sudo dd if=raspbian.img of=/dev/mmcblk0 bs=4M status=progress
+```
+or if inserted with a USB stick (find your `/dev/sd*`, or else you could write to your hard drive):
+```bash
+sudo dd if=raspbian.img of=/dev/sdb bs=4M status=progress
+```
 
 ## Drivers for Linux Host
 Linux Kernels 2.4.31 and above already have the `PL2303` and `CP210X` USB driver for the Console Lead built-in, so you should not need to install that.
