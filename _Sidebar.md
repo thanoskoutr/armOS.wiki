@@ -22,7 +22,7 @@ Table Of Contents:
   - [[Build Kernel and Transfer kernel to SD Card - Automatic|Installation#build-kernel-and-transfer-kernel-to-sd-card---automatic]]
   - [[Build Kernel - Manually|Installation#build-kernel---manually]]
   - [[Transfer kernel to SD Card - Manually|Installation#transfer-kernel-to-sd-card---manually]]
-- [[Generate Documentation]]
+- [[Generate Docs]]
   - [[Install Doxygen|Generate-Docs#install-doxygen]]
   - [[Generate Docs - Automatic|Generate-Docs#generate-docs---automatic]]
   - [[Generate Docs - Manually|Generate-Docs#generate-docs---manually]]
