@@ -115,3 +115,9 @@ Because we are not writing code to be run in an operating system we have to set 
 - `-fPIC`: Position Independent Code means that the generated machine code is not dependent on being located at a specific address in order to work.
 
 - `-nostdlib`: Don't use the C standard library. Most of the calls in the C standard library eventually interact with the operating system. We are writing a bare-metal program, and we don't have any underlying OS, so the C standard library is not going to work for us anyway.
+
+## Other Options
+There are many other selections for a toolchain either precompiled or custom. Some notable are the following:
+
+- [Linaro](https://www.linaro.org/downloads/) *(Precompiled)*:  `arm-eabi` for linux `x86_64` hosts: [gcc-linaro-7.5.0-2019.12-x86_64_arm-eabi.tar.xz](https://releases.linaro.org/components/toolchain/binaries/latest-7/arm-eabi/gcc-linaro-7.5.0-2019.12-x86_64_arm-eabi.tar.xz)
+- [crosstool-ng](https://crosstool-ng.github.io/) *(Build from Source)*
