@@ -110,3 +110,8 @@ Just make some changes, add, commit and push from the `main` branch in order to 
 You can find info about the build status in the Travis CI website.
 
 Also, see changes in the GitHub pages after its been deployed.
+
+
+## Previous Page
+
+[[Generate Docs]]

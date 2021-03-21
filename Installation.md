@@ -191,3 +191,10 @@ root@pi-4#
 - Sometimes it helps, to disconnect the cable entirely from the computer and reconnecting it before the other steps.
   - Check `dmesg` to see errors about the usb-ttl cable.
 
+## Previous Page
+
+[[Serial Connection]]
+
+## Next Page
+
+[[Raspberry Pi Hardware]]

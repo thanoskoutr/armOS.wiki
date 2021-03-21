@@ -94,10 +94,12 @@ man strings.h.3
 man printk.h.3
 ```
 
-
-
 ## Delete Docs
 To delete the Docs directory:
 ```bash
 make clean_docs
 ```
+
+## Next Page
+
+[[Deploy Docs]]
