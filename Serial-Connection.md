@@ -163,3 +163,12 @@ Guide to help with the serial connection with the Pi, and official documentation
 
 - [Adafruit's Raspberry Pi Lesson 5. Using a Console Cable](https://cdn-learn.adafruit.com/downloads/pdf/adafruits-raspberry-pi-lesson-5-using-a-console-cable.pdf)
 - [UART configuration, raspberrypi.org](https://www.raspberrypi.org/documentation/configuration/uart.md)
+
+
+## Previous Page
+
+[[Install Toolchain]]
+
+## Next Page
+
+[[Installation]]
