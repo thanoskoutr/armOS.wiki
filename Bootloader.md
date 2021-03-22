@@ -48,7 +48,7 @@ Note that:
 ## ARM Bootloader
 A main difference between ARM and `x86`, is that ARM does not have a BIOS. ARM uses only a bootloader. The bootloader is the program that runs in an embedded processor immediately after a reset of the processor and is responsible for initializing the connected devices and starting the main software (for example, the kernel of an OS). The ARM bootloader defines the vector table of the computing environment.
 
-### Raspberry Pi Bootloader
+## Raspberry Pi Bootloader
 The Raspberry Pi does not have a BIOS or a bootloader with the traditional meaning. The Raspberry Pi boot process is a little cryptic, meaning that the firmware is not open source, and the exact details are unkown. But the general boot sequence is the following:
 
 1. When the Raspberry Pi is first turned on, the ARM core is off, and the GPU core is on. At this point the SDRAM is disabled.
@@ -58,26 +58,26 @@ The Raspberry Pi does not have a BIOS or a bootloader with the traditional meani
 5. `start.elf` looks for different ARM executables, all starting with `kernel` and ending in `.img` and also reads `config.txt` and `cmdline.txt`.
 6. Once the kernel it's loaded, the GPU triggers the reset line on the ARM processor, which starts executing code.
 
-#### Raspberry Pi - 32-bit Kernel
+### Raspberry Pi - 32-bit Kernel
 If we are booting a 32-bit kernel (in `Aarch32` mode) the kernel image must have the following name:
 
 - For the Pi 1, Pi Zero: `kernel.img`
 - For the Pi 2, Pi 3: `kernel7.img`
 - For the Pi 4: `kernel7l.img`
 
-#### Raspberry Pi - 64-bit Kernel
+### Raspberry Pi - 64-bit Kernel
 If we are booting a 64-bit kernel (in `Aarch64` mode) the kernel image must have the following name:
 - For the Pi 3, Pi 4: `kernel8.img`
 
-#### Raspberry Pi - Kernel Address
+### Raspberry Pi - Kernel Address
 The memory address that the kernel image should be loaded.
 - For 32-bit kernels, kernel is loaded to address `0x8000`.
 - For 64-bit kernels, kernel is loaded to address `0x80000`.
 
 
 ## References
-https://www.raspberrypi.org/documentation/configuration/config-txt/boot.md
-https://wiki.osdev.org/ARM_RaspberryPi_Tutorial_C
+[Raspberry Pi Documentation - Boot options in config.txt](https://www.raspberrypi.org/documentation/configuration/config-txt/boot.md)
+[OSDev - Raspberry Pi Bare Bones](https://wiki.osdev.org/ARM_RaspberryPi_Tutorial_C)
 
 ## Previous Page
 

@@ -22,6 +22,10 @@ Table Of Contents:
   - [[Build Kernel and Transfer kernel to SD Card - Automatic|Installation#build-kernel-and-transfer-kernel-to-sd-card---automatic]]
   - [[Build Kernel - Manually|Installation#build-kernel---manually]]
   - [[Transfer kernel to SD Card - Manually|Installation#transfer-kernel-to-sd-card---manually]]
+- [[Bootloader]]
+  - [[x86 Bootloader|Bootloader#x86-bootloader]]
+  - [[ARM Bootloader|Bootloader#arm-bootloader]]
+  - [[Raspberry Pi Bootloader|Bootloader#raspberry-pi-bootloader]]
 - [[Raspberry Pi Hardware]]:
   - [[Pi Uart|Raspberry-Pi-Hardware#]]
   - [[Pi Config|Raspberry-Pi-Hardware#]]
