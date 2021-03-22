@@ -2,4 +2,4 @@
 
 ## Previous Page
 
-[[ARM Arch]]
+[[Raspberry Pi Hardware]]
