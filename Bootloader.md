@@ -77,6 +77,7 @@ The memory address that the kernel image should be loaded.
 
 ## References
 [Raspberry Pi Documentation - Boot options in config.txt](https://www.raspberrypi.org/documentation/configuration/config-txt/boot.md)
+
 [OSDev - Raspberry Pi Bare Bones](https://wiki.osdev.org/ARM_RaspberryPi_Tutorial_C)
 
 ## Previous Page
