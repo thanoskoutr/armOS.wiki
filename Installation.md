@@ -197,4 +197,4 @@ root@pi-4#
 
 ## Next Page
 
-[[Raspberry Pi Hardware]]
+[[Bootloader]]

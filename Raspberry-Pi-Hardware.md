@@ -2,7 +2,7 @@
 
 ## Previous Page
 
-[[Installation]]
+[[Bootloader]]
 
 ## Next Page
 
