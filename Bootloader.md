@@ -86,4 +86,4 @@ The memory address that the kernel image should be loaded.
 
 ## Next Page
 
-[[Raspberry Pi Hardware]]
+[[ARM Arch]]
