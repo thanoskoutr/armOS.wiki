@@ -26,16 +26,18 @@ Table Of Contents:
   - [[x86 Bootloader|Bootloader#x86-bootloader]]
   - [[ARM Bootloader|Bootloader#arm-bootloader]]
   - [[Raspberry Pi Bootloader|Bootloader#raspberry-pi-bootloader]]
-- [[Raspberry Pi Hardware]]:
-  - [[Pi Uart|Raspberry-Pi-Hardware#]]
-  - [[Pi Config|Raspberry-Pi-Hardware#]]
-  - [[Pi Interrupts|Raspberry-Pi-Hardware#]]
-  - [[Pi Timer|Raspberry-Pi-Hardware#]]
-  - [[Pi Led|Raspberry-Pi-Hardware#]]
 - [[ARM Arch]]:
-  - [[ARM 64vs32|ARM-Arch#]]
-  - [[ARM Exception Levels|ARM-Arch#]]
+  - [[ARM 64-bit vs 32-bit|ARM-Arch#arm-64-bit-vs-32-bit]]
+  - [[ARM Exception Levels|ARM-Arch#arm-exception-levels]]
   - [[ARM Interrupts|ARM-Arch#]]
+- [[Raspberry Pi Hardware]]:
+  - [[Pi Addresses|Raspberry-Pi-Hardware#pi-addresses]]
+  - [[Pi Models|Raspberry-Pi-Hardware#pi-models]]
+  - [[Pi Uart|Raspberry-Pi-Hardware#pi-uart]]
+  - [[Pi Config|Raspberry-Pi-Hardware#pi-config]]
+  - [[Pi Interrupts|Raspberry-Pi-Hardware#pi-interrupts]]
+  - [[Pi Timer|Raspberry-Pi-Hardware#pi-timer]]
+  - [[Pi Led|Raspberry-Pi-Hardware#pi-led]]
 - [[Implementation Docs]]:
   - [[Bootloader|Implementation-Docs#]]
   - [[Uart|Implementation-Docs#]]
