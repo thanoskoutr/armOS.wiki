@@ -448,6 +448,7 @@ We can blink the following onboard LEDs for each model, using a GPIO PIN:
 - Pi 3 B+
     - The green activity LED (`GPIO 29`) may be written
 
+> [Source for this info](https://raspberrypi.stackexchange.com/a/67433)
 
 If we want ot move the function of ACT LED to other GPIO pin, we can set the following in `config.txt`:
 ```
