@@ -241,9 +241,6 @@ The registers responsible for changing interrupt mask status are called `daifclr
 - [ARMv6 vs ARMv7](http://single-boards.com/armv6-vs-armv7/)
 - [ARMv8 Privilege and Exception levels](https://developer.arm.com/documentation/102412/0100/Privilege-and-Exception-levels)
 - [ARMv6-M exception model](https://developer.arm.com/documentation/ddi0419/c/System-Level-Architecture/System-Level-Programmers--Model/ARMv6-M-exception-model?lang=en)
-- [Procedure Call Standard for the Arm Architecture - ABI 2020Q2 documentation](https://developer.arm.com/documentation/ihi0042/j/?lang=en#subroutine-calls)
-- [Stack Overflow - What registers to save in the ARM C calling convention?](https://stackoverflow.com/questions/261419/what-registers-to-save-in-the-arm-c-calling-convention)
-- [Stack Overflow - What are callee and caller saved registers?](https://stackoverflow.com/questions/9268586/what-are-callee-and-caller-saved-registers/56178078#56178078)
 
 
 ## Previous Page
