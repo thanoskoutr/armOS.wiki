@@ -1,11 +1,11 @@
 # Create Release
-This is a basic guide for building the kernel, compressing it as a versioned release and creating a new release on GitHub.
+This is a basic guide for building the kernel, compressing the image as a versioned release and creating a new release on GitHub.
 
 ## Requirements
-In order to create a released kernel, you have to be able to build the kernel following the previous [[Installation]] guide.
+In order to create a released kernel image, you have to be able to build the kernel following the previous [[Installation]] guide.
 
-## Generate Kernel Release
-You can use the `Makefile` in order to compress the kernel image and produce the `.tar.gz` and `.zip` compressed images. The procedure is the same for either Raspberry Pi Zero and Raspberry Pi 4. But in the later case, we have to also compress the `armstub` in for the Pi to boot properly.
+## Generate Kernel Image Release
+You can use the `Makefile` in order to compress the kernel image and produce the `.tar.gz` and `.zip` compressed images. The procedure is the same for either Raspberry Pi Zero and Raspberry Pi 4. But in the later case, we have to also compress the `armstub` in order for the Pi to boot properly.
 
 ### Change Kernel Version
 After new kernel release, we can change the version of the kernel that is saved in the `Makefile`. Just change the following variable for creating a new version:
@@ -20,15 +20,31 @@ In order to build and compress for the Raspberry Pi Zero or Zero W, compile with
 ```bash
 make RASPI_MODEL=0 release
 ```
+It will produce the following for `KERNEL_VERSION = 0.1.0`:
+```bash
+kernel7-v0.1.0.tar.gz
+kernel7-v0.1.0.zip
+```
 
 ### Raspberry Pi 4
 In order to build and compress for the Raspberry Pi 4, compile with the following flag:
 ```bash
 make RASPI_MODEL=4 release
 ```
+It will produce the following for `KERNEL_VERSION = 0.1.0`:
+```bash
+kernel8-v0.1.0.tar.gz
+kernel8-v0.1.0.zip
+```
+
 Also, do the same for the armstub:
 ```bash
 make RASPI_MODEL=4 release_armstub
+```
+It will produce the following for `KERNEL_VERSION = 0.1.0`:
+```bash
+armstub-new-v0.1.0.tar.gz
+armstub-new-v0.1.0.zip
 ```
 
 ## Create new Release on GitHub
