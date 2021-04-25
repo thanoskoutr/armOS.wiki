@@ -4,6 +4,8 @@ This is a basic guide for building the kernel, uploading it to the Pi and runnin
 ## Requirements
 It is important to have a cross-compiler toolchain installed for the board you want to compile the kernel, if not follow the instructions in the [[Install-Toolchain]] page.
 
+You can also use the kernel images in the latest release, and go directly to the [[Transfer kernel to SD Card - Manually|Installation#transfer-kernel-to-sd-card---manually]] part.
+
 Also, it is recommended to test the serial connection with the Pi firstly with the Raspberry Pi OS, in order to check that the connection is correct. See the [[Serial-Connection]] page for instructions.
 
 If you want to omit the last step, just follow the following mandatory steps from the [[Serial-Connection]] page in order to be able to compile and run the kernel properly:
