@@ -4,7 +4,7 @@ This is a basic guide for building the kernel, uploading it to the Pi and runnin
 ## Requirements
 It is important to have a cross-compiler toolchain installed for the board you want to compile the kernel, if not follow the instructions in the [[Install-Toolchain]] page.
 
-You can also use the kernel images in the latest release, and go directly to the [[Transfer kernel to SD Card - Manually|Installation#transfer-kernel-to-sd-card---manually]] part.
+Instead of building from source, you can also download the kernel images from the [latest release page](https://github.com/thanoskoutr/armOS/releases/tag/v0.1.0), and go directly to the [[Transfer kernel to SD Card - Manually|Installation#transfer-kernel-to-sd-card---manually]] part.
 
 Also, it is recommended to test the serial connection with the Pi firstly with the Raspberry Pi OS, in order to check that the connection is correct. See the [[Serial-Connection]] page for instructions.
 
