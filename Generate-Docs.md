@@ -100,6 +100,10 @@ To delete the Docs directory:
 make clean_docs
 ```
 
+## Previous Page
+
+[[Create Release]]
+
 ## Next Page
 
 [[Deploy Docs]]

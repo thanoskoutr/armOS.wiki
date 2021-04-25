@@ -51,6 +51,7 @@ Table Of Contents:
   - [[Timer|Implementation-Docs#]]
   - [[Scheduler|Implementation-Docs#]]
   - [[Exception Levels|Implementation-Docs#]]
+- [[Create Release]]
 - [[Generate Docs]]
 - [[Deploy Docs]]
 - [[Coding-Style]]
