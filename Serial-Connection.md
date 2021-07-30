@@ -74,6 +74,7 @@ The connections will be the following:
 - The **white** lead to `TXD` (`GPIO14`) on the Pi (Physical `Pin 8`)
 - The **green** lead to `RXD` (`GPIO15`) on the pI (Physical `Pin 10`)
 
+![pi-gpio](https://i.imgur.com/W8AFHst.png)
 
 ## Enable Serial Console - Raspberry Pi OS
 Firstly, we are going to configure the serial connection with the Pi using the Raspberry Pi OS, in order to make sure the connection is working and stable, and then try to connect with our custom kernel.
